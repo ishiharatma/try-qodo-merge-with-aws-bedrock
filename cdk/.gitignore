@@ -1,0 +1,13 @@
+# AWS CDK
+node_modules
+.DS_Store
+cdk.out
+
+# Other AWS
+.aws/credentials
+.aws/config
+.aws/cli/cache/
+.aws/amazonq/history/
+.aws/amazonq/cache/
+.aws/amazonq/*.log
+.aws/sso/cache/
